@@ -32,6 +32,6 @@ Telegram Desktop exports do not reliably preserve forum topic attribution. JSON 
 
 Business and Enterprise include an optional history service for extended history and synchronization through Telegram's MTProto API. The regular bot continues to provide live chat.
 
-In **Telegram connection**, find the assigned service account and select **Open history service**. Invite that account to your Telegram group, then return to the dashboard and wait for its status to show connected. You can then select **Fetch earlier messages** to fetch up to 1,000 earlier messages per action.
+In **Telegram connection**, find the assigned service account and select **Open history service**. Invite that account to your Telegram group, then return to the dashboard and wait for its status to show connected. Select **Sync recent history (up to 1,000)** to import the most recent 1,000 messages. Repeating this action refreshes that recent window; it does not step backward through the full archive.
 
 You invite WidgetBot's assigned service account; you do not provide a personal Telegram session, login code or password. If no service account is available, or verification continues to fail, use the dashboard's support page.
