@@ -1,5 +1,7 @@
 # Tutorial
 
+This tutorial covers Discord. For a Telegram group, follow [Telegram setup](/tutorial/telegram).
+
 To get started with WidgetBot, first you must invite the bot to your server.
 
 ::: tip Need help?
